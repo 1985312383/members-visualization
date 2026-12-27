@@ -3,14 +3,14 @@
   "monthly_stars": {
     "2026-10": 45,
     "2026-11": 29,
-    "2026-12": 36
+    "2026-12": 39
   },
   "monthly_total_stars": {
     "2026-10": 45,
     "2026-11": 74,
-    "2026-12": 110
+    "2026-12": 113
   },
-  "star_count": 110,
+  "star_count": 113,
   "history_source": "github_weekly_aggregates",
-  "history_updated_at": "2026-12-26T02:11:51+00:00"
+  "history_updated_at": "2026-12-27T01:20:23+00:00"
 }

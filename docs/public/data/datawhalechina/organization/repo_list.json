@@ -1,27 +1,27 @@
 [
   {
     "name": "datawhalechina/hello-agents",
-    "star_count": 91009
+    "star_count": 91079
   },
   {
     "name": "datawhalechina/happy-llm",
-    "star_count": 35469
+    "star_count": 35484
   },
   {
     "name": "datawhalechina/self-llm",
-    "star_count": 33042
+    "star_count": 33043
   },
   {
     "name": "datawhalechina/pumpkin-book",
-    "star_count": 26221
+    "star_count": 26217
   },
   {
     "name": "datawhalechina/llm-cookbook",
-    "star_count": 25074
+    "star_count": 25081
   },
   {
     "name": "datawhalechina/easy-vibe",
-    "star_count": 20740
+    "star_count": 20741
   },
   {
     "name": "datawhalechina/leedl-tutorial",
@@ -29,23 +29,23 @@
   },
   {
     "name": "datawhalechina/easy-rl",
-    "star_count": 15005
+    "star_count": 15008
   },
   {
     "name": "datawhalechina/llm-universe",
-    "star_count": 14429
+    "star_count": 14433
   },
   {
     "name": "datawhalechina/all-in-rag",
-    "star_count": 13816
+    "star_count": 13822
   },
   {
     "name": "datawhalechina/Agent-Learning-Hub",
-    "star_count": 10351
+    "star_count": 10371
   },
   {
     "name": "datawhalechina/so-large-lm",
-    "star_count": 7829
+    "star_count": 7830
   },
   {
     "name": "datawhalechina/fun-rec",
@@ -53,19 +53,19 @@
   },
   {
     "name": "datawhalechina/vibe-vibe",
-    "star_count": 6342
+    "star_count": 6344
   },
   {
     "name": "datawhalechina/joyful-pandas",
-    "star_count": 5236
+    "star_count": 5235
   },
   {
     "name": "datawhalechina/tiny-universe",
-    "star_count": 5191
+    "star_count": 5194
   },
   {
     "name": "datawhalechina/every-embodied",
-    "star_count": 4843
+    "star_count": 4845
   },
   {
     "name": "datawhalechina/competition-baseline",
@@ -89,7 +89,7 @@
   },
   {
     "name": "datawhalechina/diy-llm",
-    "star_count": 3307
+    "star_count": 3309
   },
   {
     "name": "datawhalechina/deepagents-in-action",
@@ -101,11 +101,11 @@
   },
   {
     "name": "datawhalechina/whale-quant",
-    "star_count": 3006
+    "star_count": 3008
   },
   {
     "name": "datawhalechina/zero-to-sglang",
-    "star_count": 2609
+    "star_count": 2614
   },
   {
     "name": "datawhalechina/handy-ollama",
@@ -113,11 +113,11 @@
   },
   {
     "name": "datawhalechina/how-agentic",
-    "star_count": 2450
+    "star_count": 2483
   },
   {
     "name": "datawhalechina/team-learning",
-    "star_count": 2430
+    "star_count": 2429
   },
   {
     "name": "datawhalechina/hello-claw",
@@ -129,11 +129,11 @@
   },
   {
     "name": "datawhalechina/agentic-rl-lab",
-    "star_count": 1896
+    "star_count": 1899
   },
   {
     "name": "datawhalechina/team-learning-data-mining",
-    "star_count": 1890
+    "star_count": 1891
   },
   {
     "name": "datawhalechina/key-book",
@@ -157,23 +157,23 @@
   },
   {
     "name": "datawhalechina/torch-rechub",
-    "star_count": 1253
+    "star_count": 1251
   },
   {
     "name": "datawhalechina/leetcode-notes",
-    "star_count": 1192
+    "star_count": 1191
   },
   {
     "name": "datawhalechina/base-llm",
-    "star_count": 1178
+    "star_count": 1177
   },
   {
     "name": "datawhalechina/wonderful-sql",
-    "star_count": 1170
+    "star_count": 1171
   },
   {
     "name": "datawhalechina/dive-into-embodied-ai",
-    "star_count": 1134
+    "star_count": 1136
   },
   {
     "name": "datawhalechina/machine-learning-toy-code",
@@ -185,7 +185,7 @@
   },
   {
     "name": "datawhalechina/intro-mathmodel",
-    "star_count": 967
+    "star_count": 968
   },
   {
     "name": "datawhalechina/team-learning-nlp",
@@ -193,15 +193,15 @@
   },
   {
     "name": "datawhalechina/reasoning-kingdom",
-    "star_count": 911
+    "star_count": 912
   },
   {
     "name": "datawhalechina/hugging-infra",
-    "star_count": 889
+    "star_count": 891
   },
   {
     "name": "datawhalechina/team-learning-program",
-    "star_count": 852
+    "star_count": 851
   },
   {
     "name": "datawhalechina/handy-multi-agent",
@@ -213,15 +213,15 @@
   },
   {
     "name": "datawhalechina/unlock-deepseek",
-    "star_count": 745
+    "star_count": 746
   },
   {
     "name": "datawhalechina/jev-cookbook",
-    "star_count": 745
+    "star_count": 746
   },
   {
     "name": "datawhalechina/quant-for-beginners",
-    "star_count": 710
+    "star_count": 712
   },
   {
     "name": "datawhalechina/self-dify",
@@ -245,7 +245,7 @@
   },
   {
     "name": "datawhalechina/happy-figure",
-    "star_count": 529
+    "star_count": 530
   },
   {
     "name": "datawhalechina/learn-world-model",
@@ -273,7 +273,7 @@
   },
   {
     "name": "datawhalechina/Path2AGI",
-    "star_count": 442
+    "star_count": 441
   },
   {
     "name": "datawhalechina/learn-python-the-smart-way",
@@ -281,7 +281,7 @@
   },
   {
     "name": "datawhalechina/agent-tutorial",
-    "star_count": 426
+    "star_count": 425
   },
   {
     "name": "datawhalechina/yolo-master",
@@ -377,7 +377,7 @@
   },
   {
     "name": "datawhalechina/huawei-od-python",
-    "star_count": 209
+    "star_count": 210
   },
   {
     "name": "datawhalechina/undingable-optimization",
@@ -468,12 +468,12 @@
     "star_count": 116
   },
   {
-    "name": "datawhalechina/ai-prompting-for-everyone",
-    "star_count": 112
+    "name": "datawhalechina/mini-workbuddy",
+    "star_count": 113
   },
   {
-    "name": "datawhalechina/mini-workbuddy",
-    "star_count": 110
+    "name": "datawhalechina/ai-prompting-for-everyone",
+    "star_count": 112
   },
   {
     "name": "datawhalechina/ai-skills-for-everyone",
@@ -597,7 +597,7 @@
   },
   {
     "name": "datawhalechina/agentic-robotics",
-    "star_count": 52
+    "star_count": 53
   },
   {
     "name": "datawhalechina/scientific-computing",
@@ -605,7 +605,7 @@
   },
   {
     "name": "datawhalechina/ai-wiki",
-    "star_count": 47
+    "star_count": 48
   },
   {
     "name": "datawhalechina/gguf-quant-internals",
